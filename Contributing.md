@@ -4,4 +4,4 @@ Contributing to a project not only means submitting code fixes. Many times we ne
 
 * **Do I know how to help?** If you are new to the project or want to add a new feature I recommend cloning or forking the project, review the source code, and the coding style guide so when you do start writing code there are no issues merging. if you are not able to contribute create an issue or hang out in the Slack/IRC/Discord/Etc.
 
-* ** One merge per issue fix.** By doing this it allows multiple developers ( who specialize in certain areas) review issues within parts of the code base that they are familiar with.
+* **One merge per issue fix.** By doing this it allows multiple developers ( who specialize in certain areas) review issues within parts of the code base that they are familiar with.
