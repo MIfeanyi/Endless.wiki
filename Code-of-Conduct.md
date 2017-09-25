@@ -1,7 +1,6 @@
 We follow the [ Ubuntu Code of Conduct v2.0](https://www.ubuntu.com/about/about-ubuntu/conduct)
 
-> 
-Community
+>Community
 
 Ubuntu is about showing humanity to one another: the word itself captures the spirit of being human.
 
