@@ -1,6 +1,6 @@
 We follow the [ Ubuntu Code of Conduct v2.0](https://www.ubuntu.com/about/about-ubuntu/conduct)
 
->Community
+" Community
 
 Ubuntu is about showing humanity to one another: the word itself captures the spirit of being human.
 
@@ -79,4 +79,4 @@ When in doubt, ask for a second opinion. Perceived conflicts of interest are imp
 
 This Code is not exhaustive or complete. It is not a rulebook; it serves to distil our common understanding of a collaborative, shared environment and goals. We expect it to be followed in spirit as much as in the letter.
 
-The Ubuntu Code of Conduct is licensed under the Creative Commons Attribution-Share Alike 3.0 license. You may re-use it for your own project, and modify it as you wish, just please allow others to use your modifications and give credit to the Ubuntu Project!
+The Ubuntu Code of Conduct is licensed under the Creative Commons Attribution-Share Alike 3.0 license. You may re-use it for your own project, and modify it as you wish, just please allow others to use your modifications and give credit to the Ubuntu Project! " - Ubuntu Code of Conduct
